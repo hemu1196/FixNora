@@ -1,0 +1,1 @@
+<resources><style name="LaunchTheme" parent="@android:style/Theme.Light.NoTitleBar"><item name="android:windowSplashScreenBackground">#0F766E</item><item name="android:windowSplashScreenAnimatedIcon">@drawable/fixnora_mark</item><item name="android:windowBackground">@drawable/launch_background</item></style></resources>

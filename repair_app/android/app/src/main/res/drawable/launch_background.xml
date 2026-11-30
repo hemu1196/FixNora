@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><layer-list xmlns:android="http://schemas.android.com/apk/res/android"><item><shape><solid android:color="#0F766E" /></shape></item><item android:gravity="center" android:width="96dp" android:height="96dp" android:drawable="@drawable/fixnora_mark" /></layer-list>

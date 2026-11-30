@@ -1,0 +1,18 @@
+project_id = "fixnora"
+
+[auth]
+enabled = true
+site_url = "in.fixnora.demo://auth-callback"
+additional_redirect_urls = ["in.fixnora.demo://auth-callback"]
+minimum_password_length = 10
+password_requirements = "lower_upper_letters_digits_symbols"
+
+[auth.email]
+enable_signup = true
+enable_confirmations = true
+double_confirm_changes = true
+secure_password_change = true
+
+[functions.validate-upload]
+verify_jwt = false
+# Handler verifies every token using auth.getUser(). Supports newer signing keys.

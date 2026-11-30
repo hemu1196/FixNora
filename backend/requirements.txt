@@ -1,0 +1,13 @@
+fastapi==0.165.0
+uvicorn==0.55.0
+sqlalchemy[asyncio]==2.0.58
+aiosqlite==0.22.1
+asyncpg==0.32.0
+argon2-cffi==25.1.0
+PyJWT==2.15.1
+python-multipart==0.0.34
+reportlab==5.1.2
+pillow==13.0.0
+pytest==9.2.0
+httpx==0.29.0
+pypdf==7.2.0
